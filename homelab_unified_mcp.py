@@ -95,6 +95,12 @@ def compose_servers():
 compose_servers()
 
 
-if __name__ == "__main__":
-    # Run the unified server
+
+
+def main():
+    """Main entry point for the unified MCP server"""
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
